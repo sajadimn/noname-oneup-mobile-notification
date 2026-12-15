@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.1.0
+
+- Notification icons from a config: a small icon, a default large icon and any number of named large icons (for example `heart`), registered in Project Settings > Mobile Notifications by the package whenever the config or one of its images changes, or from `OneUp/MobileNotification/Apply Icons`.
+- The package turns on Read/Write on those images, which Unity needs, and warns when one is not square or too small.
+
 ## 2.0.0
 
 - Same structure and names as the project scripts it replaces: `MobileNotification.Instance` with Android and iOS versions, `Init`, `CallNotification`, `CancelAllNotifications`. Global namespace, no UniTask.

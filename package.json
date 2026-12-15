@@ -1,12 +1,12 @@
 {
   "name": "noname-oneup-mobile-notification",
   "displayName": "Mobile Notification",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "unity": "2022.3",
   "license": "MIT",
   "type": "Tools",
   "category": "Utilities",
-  "description": "Local notifications for Android and iOS: per-type channels, random body texts, quiet night hours, permission and cancel, with its own config.",
+  "description": "Local notifications for Android and iOS: per-type channels, random body texts, quiet night hours, permission and cancel, icons registered from its own config.",
   "dependencies": {
     "com.unity.mobile.notifications": "2.4.3"
   },
