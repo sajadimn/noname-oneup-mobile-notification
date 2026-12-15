@@ -2,7 +2,8 @@
     "name": "Noname.OneUp.MobileNotification.Editor",
     "rootNamespace": "",
     "references": [
-        "Noname.OneUp.MobileNotification"
+        "Noname.OneUp.MobileNotification",
+        "Unity.Notifications"
     ],
     "includePlatforms": [
         "Editor"

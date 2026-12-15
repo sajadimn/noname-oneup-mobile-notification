@@ -15,7 +15,9 @@ public static class MobileNotificationConfigGenerator
         CreateFolder("Assets", "Settings");
         CreateFolder("Assets/Settings", "MobileNotification");
         CreateFolder("Assets/Settings/MobileNotification", "Resources");
+        CreateFolder("Assets/Settings/MobileNotification", "Editor");
         Create<MobileNotificationConfig>(MobileNotificationConfig.AssetPath);
+        Create<MobileNotificationIconsConfig>(MobileNotificationIconsConfig.AssetPath);
     }
 
     private static void CreateFolder(string parent, string name)
