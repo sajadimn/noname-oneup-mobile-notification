@@ -1,15 +1,34 @@
 {
   "name": "noname-oneup-mobile-notification",
-  "displayName": "OneUp Mobile Notification",
-  "version": "1.0.0",
-  "unity": "2021.3",
+  "displayName": "Mobile Notification",
+  "version": "2.0.0",
+  "unity": "2022.3",
   "license": "MIT",
   "type": "Tools",
   "category": "Utilities",
-  "description": "Game-independent local notifications for Android and iOS, with permissions, configurable channels and icons, scheduling and cancellation.",
-  "dependencies": { "com.unity.mobile.notifications": "2.4.3" },
-  "keywords": ["Noname", "OneUp", "Android", "iOS", "Notifications"],
-  "author": { "name": "OneUp", "email": "imani.sajad92@gmail.com", "url": "https://github.com/sajadimn" },
-  "repository": { "type": "git", "url": "https://github.com/sajadimn/noname-oneup-mobile-notification.git" },
-  "samples": [{ "displayName": "Example", "description": "Request permission and schedule a reminder without any game dependencies.", "path": "Samples~/Example" }]
+  "description": "Local notifications for Android and iOS: per-type channels, random body texts, quiet night hours, permission and cancel, with its own config.",
+  "dependencies": {
+    "com.unity.mobile.notifications": "2.4.3"
+  },
+  "samples": [],
+  "hideInEditor": true,
+  "keywords": [
+    "Noname",
+    "OneUp",
+    "Mobile",
+    "Local",
+    "Notification"
+  ],
+  "author": {
+    "name": "OneUp",
+    "email": "imani.sajad92@gmail.com",
+    "url": "https://github.com/sajadimn"
+  },
+  "repository": {
+    "url": "https://github.com/sajadimn/noname-oneup-mobile-notification.git",
+    "type": "git"
+  },
+  "publishConfig": {
+    "registry": "https://github.com/sajadimn/noname-oneup-mobile-notification"
+  }
 }

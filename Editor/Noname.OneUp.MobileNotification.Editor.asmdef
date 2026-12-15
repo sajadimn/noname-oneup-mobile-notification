@@ -1,5 +1,18 @@
 {
-  "name": "Noname.OneUp.MobileNotification.Editor",
-  "references": ["Noname.OneUp.MobileNotification"],
-  "includePlatforms": ["Editor"]
+    "name": "Noname.OneUp.MobileNotification.Editor",
+    "rootNamespace": "",
+    "references": [
+        "Noname.OneUp.MobileNotification"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
 }

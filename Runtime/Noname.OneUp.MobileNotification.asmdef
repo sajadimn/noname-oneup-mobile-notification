@@ -1,6 +1,17 @@
 {
-  "name": "Noname.OneUp.MobileNotification",
-  "rootNamespace": "Noname.OneUp.Notifications",
-  "references": ["Unity.Notifications.Android", "Unity.Notifications.iOS"],
-  "autoReferenced": true
+    "name": "Noname.OneUp.MobileNotification",
+    "rootNamespace": "",
+    "references": [
+        "Unity.Notifications.Android",
+        "Unity.Notifications.iOS"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
 }
