@@ -1,0 +1,5 @@
+{
+  "name": "Noname.OneUp.MobileNotification.Editor",
+  "references": ["Noname.OneUp.MobileNotification"],
+  "includePlatforms": ["Editor"]
+}

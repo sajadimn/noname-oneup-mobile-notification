@@ -1,0 +1,15 @@
+{
+  "name": "noname-oneup-mobile-notification",
+  "displayName": "OneUp Mobile Notification",
+  "version": "1.0.0",
+  "unity": "2021.3",
+  "license": "MIT",
+  "type": "Tools",
+  "category": "Utilities",
+  "description": "Game-independent local notifications for Android and iOS, with permissions, configurable channels and icons, scheduling and cancellation.",
+  "dependencies": { "com.unity.mobile.notifications": "2.4.3" },
+  "keywords": ["Noname", "OneUp", "Android", "iOS", "Notifications"],
+  "author": { "name": "OneUp", "email": "imani.sajad92@gmail.com", "url": "https://github.com/sajadimn" },
+  "repository": { "type": "git", "url": "https://github.com/sajadimn/noname-oneup-mobile-notification.git" },
+  "samples": [{ "displayName": "Example", "description": "Request permission and schedule a reminder without any game dependencies.", "path": "Samples~/Example" }]
+}

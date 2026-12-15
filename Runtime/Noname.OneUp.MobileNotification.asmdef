@@ -1,0 +1,6 @@
+{
+  "name": "Noname.OneUp.MobileNotification",
+  "rootNamespace": "Noname.OneUp.Notifications",
+  "references": ["Unity.Notifications.Android", "Unity.Notifications.iOS"],
+  "autoReferenced": true
+}
